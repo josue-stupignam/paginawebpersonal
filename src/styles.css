@@ -1,0 +1,455 @@
+/* Importación de fuentes con estilo vintage / prensa */
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Montserrat:wght@500;700;800&display=swap');
+
+:root {
+  --bg-cream: #f5f2eb;
+  --bg-card: #ece7dc;
+  --bg-card-alt: #fbf9f5;
+  --border-dark: #231f20;
+  --text-dark: #231f20;
+  --text-muted: #57524e;
+  --accent-gold: #d4a359;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: 'Courier Prime', monospace, serif;
+  line-height: 1.5;
+}
+
+.vintage-wrapper {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* Barra de Navegación Retro */
+.retro-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid var(--border-dark);
+  background-color: var(--bg-card);
+  padding: 0.75rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.nav-group {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.retro-pill-btn {
+  background-color: var(--border-dark);
+  color: var(--bg-cream);
+  padding: 0.4rem 1.1rem;
+  border-radius: 50px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 1px;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.retro-pill-btn:hover {
+  opacity: 0.85;
+}
+
+.retro-pill-btn.btn-highlight {
+  background-color: #8c2a1c;
+  color: #ffffff;
+}
+
+/* Emblema Hexagonal Central */
+.retro-emblem {
+  width: 50px;
+  height: 50px;
+  background-color: var(--border-dark);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emblem-inner {
+  width: 44px;
+  height: 44px;
+  background-color: var(--bg-cream);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-weight: 800;
+  font-size: 0.75rem;
+  color: var(--border-dark);
+}
+
+.emblem-lines {
+  font-size: 0.6rem;
+  line-height: 0.5;
+}
+
+/* Rejilla Estilo Bento Grid */
+.bento-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bento-card {
+  border: 2px solid var(--border-dark);
+  background-color: var(--bg-card-alt);
+  overflow: hidden;
+}
+
+.card-header-bar {
+  background-color: var(--border-dark);
+  color: var(--bg-cream);
+  text-align: center;
+  padding: 0.3rem 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Presentación Hero */
+.hero-content {
+  display: flex;
+  padding: 2rem;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.photo-frame {
+  border: 2px solid var(--border-dark);
+  padding: 6px;
+  background-color: var(--bg-cream);
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.vintage-photo {
+  width: 180px;
+  height: 200px;
+  object-fit: cover;
+  filter: grayscale(80%) sepia(20%);
+  border: 1px solid var(--border-dark);
+}
+
+.photo-caption {
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.hero-details {
+  flex-grow: 1;
+}
+
+.vintage-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  line-height: 1.1;
+  margin-bottom: 0.2rem;
+}
+
+.vintage-subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+}
+
+.info-box {
+  margin-bottom: 1rem;
+  border-left: 3px solid var(--border-dark);
+  padding-left: 0.75rem;
+}
+
+.info-box h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.2rem;
+}
+
+.info-box ul {
+  list-style: none;
+}
+
+.info-box a {
+  color: var(--text-dark);
+  font-weight: bold;
+}
+
+.social-pills {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.social-pill {
+  border: 1px solid var(--border-dark);
+  padding: 0.2rem 0.8rem;
+  border-radius: 20px;
+  color: var(--text-dark);
+  text-decoration: none;
+  font-size: 0.75rem;
+  font-weight: bold;
+  background-color: var(--bg-card);
+}
+
+.social-pill:hover {
+  background-color: var(--border-dark);
+  color: var(--bg-cream);
+}
+
+.action-row {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.vintage-action-btn {
+  padding: 0.6rem 1.2rem;
+  border: 2px solid var(--border-dark);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  box-shadow: 3px 3px 0px var(--border-dark);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.vintage-action-btn.primary {
+  background-color: var(--border-dark);
+  color: var(--bg-cream);
+}
+
+.vintage-action-btn.secondary {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+}
+
+.vintage-action-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px var(--border-dark);
+}
+
+/* Hobbies Bento Grid */
+.hobbies-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.hobby-bento-item {
+  border-right: 2px solid var(--border-dark);
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.hobby-bento-item:last-child {
+  border-right: none;
+}
+
+.hobby-img-wrapper {
+  border: 1px solid var(--border-dark);
+  height: 160px;
+  overflow: hidden;
+  margin-bottom: 0.8rem;
+}
+
+.hobby-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(50%) sepia(10%);
+}
+
+.hobby-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+.hobby-text p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Criptografía Bento Grid */
+.crypto-bento-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.crypto-block {
+  padding: 1.5rem;
+}
+
+.crypto-block.border-left {
+  border-left: 2px solid var(--border-dark);
+}
+
+.crypto-section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid var(--border-dark);
+  padding-bottom: 0.4rem;
+}
+
+.crypto-desc {
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.timeline-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.timeline-item {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  padding: 0.6rem;
+  font-size: 0.8rem;
+}
+
+.creators-editorial-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.creator-card {
+  border-left: 3px solid var(--border-dark);
+  padding-left: 0.6rem;
+  background-color: var(--bg-card);
+  padding: 0.5rem;
+}
+
+.creator-card h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem;
+}
+
+.creator-card p {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.course-footer {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  text-align: right;
+  border-top: 1px dashed var(--border-dark);
+  padding-top: 0.5rem;
+}
+
+/* Modal Vintage */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(35, 31, 32, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.vintage-modal {
+  background-color: var(--bg-cream);
+  border: 2px solid var(--border-dark);
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 6px 6px 0px var(--border-dark);
+}
+
+.modal-header {
+  background-color: var(--border-dark);
+  color: var(--bg-cream);
+  padding: 0.6rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-x {
+  background: none;
+  border: none;
+  color: var(--bg-cream);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.modal-body {
+  padding: 1.2rem;
+}
+
+.key-box {
+  background-color: #1a1a1a;
+  color: #00ff66;
+  padding: 0.8rem;
+  font-size: 0.75rem;
+  white-space: pre-wrap;
+  word-break: break-all;
+  margin-top: 0.8rem;
+  border: 1px solid var(--border-dark);
+}
+
+.modal-footer {
+  padding: 0.8rem 1.2rem;
+  text-align: right;
+  border-top: 1px solid var(--border-dark);
+}
+
+/* Pie de Página */
+.vintage-footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+  border-top: 2px solid var(--border-dark);
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+/* Ajustes para Móviles */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+  }
+  .retro-navbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .hobbies-container, .crypto-bento-grid {
+    grid-template-columns: 1fr;
+  }
+  .hobby-bento-item, .crypto-block.border-left {
+    border-right: none;
+    border-left: none;
+    border-top: 2px solid var(--border-dark);
+  }
+}
