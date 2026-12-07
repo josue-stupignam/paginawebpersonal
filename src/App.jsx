@@ -1,9 +1,7 @@
-import React, { useState } from 'react';
+import React from 'react';
 import './styles.css';
 
 export default function App() {
-  const [showKeyModal, setShowKeyModal] = useState(false);
-
   return (
     <div className="vintage-wrapper">
       {/* Rejilla Principal Bento Grid */}
@@ -57,9 +55,13 @@ export default function App() {
                 >
                   Descargar CV (PDF)
                 </a>
-                <button onClick={() => setShowKeyModal(true)} className="vintage-action-btn secondary">
+                <a 
+                  href="/public.pem" 
+                  download="public.pem" 
+                  className="vintage-action-btn secondary"
+                >
                   Mi llave Pública
-                </button>
+                </a>
               </div>
             </div>
           </div>
@@ -150,31 +152,6 @@ export default function App() {
 </section>
 
       </main>
-
-      {/* Modal para la Llave Pública */}
-      {showKeyModal && (
-        <div className="modal-overlay" onClick={() => setShowKeyModal(false)}>
-          <div className="vintage-modal" onClick={(e) => e.stopPropagation()}>
-            <div className="modal-header">
-              <h3>🔑 MI LLAVE PÚBLICA (RSA)</h3>
-              <button className="close-x" onClick={() => setShowKeyModal(false)}>✕</button>
-            </div>
-            <div className="modal-body">
-              <p><strong>Estado:</strong> Enlace preparado para la práctica de RSA.</p>
-              <pre className="key-box">
-{`-----BEGIN PUBLIC KEY-----
-MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzRSA...
-[Se generará en la práctica de RSA de Criptografía]
------END PUBLIC KEY-----`}
-              </pre>
-            </div>
-            <div className="modal-footer">
-              <button className="retro-pill-btn" onClick={() => setShowKeyModal(false)}>CERRAR</button>
-            </div>
-          </div>
-        </div>
-      )}
-
     </div>
   );
 }
